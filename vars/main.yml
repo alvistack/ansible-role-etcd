@@ -1,6 +1,6 @@
 ---
 
-# Copyright 2026 Wong Hoi Sing Edison <hswong3i@pantarei-design.com>
+# Copyright 2027 Wong Hoi Sing Edison <hswong3i@pantarei-design.com>
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -16,5 +16,5 @@
 
 _etcd_version: "{{ __etcd_version[etcd_release] }}"
 __etcd_version:
-  "3.7": 3.7.4
-  "3.6": 3.6.17
+  "3.7": 3.7.5
+  "3.6": 3.6.18
